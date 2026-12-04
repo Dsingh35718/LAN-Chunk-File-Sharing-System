@@ -289,4 +289,6 @@ This project was developed for educational purposes
 to demonstrate computer networking, distributed systems,
 peer-to-peer communication, and file integrity verification.
 
-Use only on authorized networks.
+Use only on authorized networks.          
+
+![Python Unit Tests](https://github.com/Dsingh35718/LAN-Chunk-File-Sharing-System/actions/workflows/python-tests.yml/badge.svg)
