@@ -1,6 +1,6 @@
 # LAN Chunk File Sharing System
 
-![Python](https://img.shields.io/badge/Python-3.9%2B-blue.svg)
+![Python](https://img.shields.io/badge/Python-3.10%2B-blue.svg)![Python](https://img.shields.io/badge/Python-3.9%2B-blue.svg)
 ![Protocol](https://img.shields.io/badge/Protocol-TCP-007ACC.svg)
 ![Tests](<https://img.shields.io/badge/Tests-4%20Passed-2EA44F.svg>)
 ![Status](<https://img.shields.io/badge/Status-Academic%20Project-blue.svg>)
@@ -91,10 +91,12 @@ All four Merkle tree unit tests passed.
 
 ## Requirements
 
-- Python 3.9 or newer
+- Python 3.10 or newer
 - macOS, Linux, or Windows
 - Tailscale (optional)
 - Wireshark (optional)
+- Automated unit testing is configured for Python 3.10,
+  3.11, 3.12, 3.13, and 3.14 using GitHub Actions.
 
 The core project uses the Python standard library.
 
