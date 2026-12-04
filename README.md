@@ -1,9 +1,9 @@
 # LAN Chunk File Sharing System
 
-![Python](https://img.shields.io/badge/Python-3.9%2B-blue)
-![Protocol](https://img.shields.io/badge/Protocol-TCP-green)
-![Tests](https://img.shields.io/badge/Unit_Tests-4_Passed-brightgreen)
-![Status](https://img.shields.io/badge/Status-Academic_Project-blue)
+![Python](https://img.shields.io/badge/Python-3.9%2B-blue.svg)
+![Protocol](https://img.shields.io/badge/Protocol-TCP-007ACC.svg)
+![Tests](<https://img.shields.io/badge/Tests-4%20Passed-2EA44F.svg>)
+![Status](<https://img.shields.io/badge/Status-Academic%20Project-blue.svg>)
 
 ## Project Overview
 
@@ -89,7 +89,7 @@ All four Merkle tree unit tests passed.
 - No application-level encryption or authentication.
 - Loopback results do not represent all network conditions.
 
-### Requirements
+## Requirements
 
 - Python 3.9 or newer
 - macOS, Linux, or Windows
@@ -255,10 +255,35 @@ LAN-Chunk-File-Sharing-System/
 ├── tailscale_check.py
 ├── test_merkle.py
 ├── benchmark_seed_vs_peer.py
-└── shared_files/
+└├── shared_files/
+│   ├── file1.txt
+│   ├── file2.txt
+│   ├── file3.txt
+│   ├── file4.txt
+│   └── file5.txt
+└── docs/
+    ├── Project_Report.pdf
+    └── Project_Presentation.pptx
 ```
 
-## Academic Purpose
+## Project Documentation
+
+| Document                                              | Description                                                      |
+| ----------------------------------------------------- | ---------------------------------------------------------------- |
+| [Project Report](docs/Project_Report.pdf)              | System design, implementation, testing, and experimental results |
+| [Project Presentation](docs/Project_Presentation.pptx) | Project architecture, demonstration, and performance evaluation  |
+
+## Technologies Used
+
+- Python
+- TCP/IP Socket Programming
+- JSON and Base64
+- Merkle Trees
+- MD5 and SHA-256
+- Tailscale
+- Wireshark
+- Git and GitHub
+- Python unittest
 
 This project was developed for educational purposes
 to demonstrate computer networking, distributed systems,
