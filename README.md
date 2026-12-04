@@ -292,3 +292,41 @@ peer-to-peer communication, and file integrity verification.
 Use only on authorized networks.          
 
 ![Python Unit Tests](https://github.com/Dsingh35718/LAN-Chunk-File-Sharing-System/actions/workflows/python-tests.yml/badge.svg)
+
+
+
+
+## Fresh-Clone Reproducibility Verification
+
+The project was independently cloned from GitHub and tested
+on December 3, 2026, using macOS.
+
+All four Merkle tree unit tests passed, and 20 benchmark
+trials were completed successfully.
+
+### Fresh-Clone Benchmark Results
+
+| Metric                | Seed-only | Peer-assisted |
+| --------------------- | --------: | ------------: |
+| Trials                |        10 |            10 |
+| Median download time  |  21.00 ms |      21.70 ms |
+| Minimum download time |  19.10 ms |      19.90 ms |
+| Maximum download time |  25.90 ms |      26.80 ms |
+| Seed bytes per trial  |   162,680 |        81,340 |
+| Peer bytes per trial  |         0 |        81,340 |
+| Verified downloads    |     20/20 |         20/20 |
+| Verification success  |      100% |          100% |
+
+### Key Findings
+
+- 50% reduction in seed server data transmission.
+- 40 out of 40 benchmark downloads verified successfully.
+- All four Merkle tree unit tests passed.
+- Comparable median download times.
+- Successful reproduction from a fresh GitHub clone.
+
+The results demonstrate reduced seed server workload
+without a substantial increase in download time in this
+controlled local experiment.
+
+[Download Benchmark Results](benchmarks/fresh_clone_benchmark.csv)
