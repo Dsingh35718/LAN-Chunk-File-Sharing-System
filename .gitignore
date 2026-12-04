@@ -1,0 +1,37 @@
+# macOS
+.DS_Store
+._*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Credentials and configuration
+.env
+.env.*
+*.pem
+*.key
+
+# Runtime files and downloaded chunks
+peer_data/
+*.log
+
+# Network captures and raw results
+*.pcap
+*.pcapng
+results/
+
+# Archives
+*.zip
